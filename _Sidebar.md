@@ -1,2 +1,2 @@
-Goals
-Status
+* Goals
+* Status
